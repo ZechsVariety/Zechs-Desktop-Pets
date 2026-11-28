@@ -12,7 +12,7 @@ v0.0 (2026-11-26)
 
 
 
-v0.1 (WIP)
+v0.1 (2026-11-27)
 
 * Animations:
 
@@ -21,4 +21,12 @@ v0.1 (WIP)
   * Key animations (drag, toss, fall soft, fall hard, kill)
   * Turning
 * New spawn (fall from top)
+
+
+
+v0.2 (WIP)
+
+* Animations:
+
+  * Underwear glide
 

@@ -83,7 +83,7 @@
         {
           "folder" : "spongebob",
           "author" : "Zecheriah",
-          "lastupdate" : "2026-11-27"
+          "lastupdate" : "2026-11-28"
         }
       ],
       "vanillaPets": [
@@ -255,14 +255,14 @@
           "lastupdate": "2026-11-25"
         },
         {
+          "folder" : "spongebob",
+          "author" : "Zecheriah",
+          "lastupdate" : "2026-11-28"
+        },
+        {
           "folder": "twin_shot",
           "author": "Zecheriah",
           "lastupdate": "2026-11-23"
-        },
-        {
-          "folder" : "spongebob",
-          "author" : "Zecheriah",
-          "lastupdate" : "2026-11-27"
         },
         {
           "folder": "jerma_compact",
@@ -391,7 +391,7 @@
         {
           "folder" : "spongebob",
           "author" : "Zecheriah",
-          "lastupdate" : "2026-11-27"
+          "lastupdate" : "2026-11-28"
         }
       ]
     },
