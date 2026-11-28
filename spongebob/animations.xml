@@ -27,6 +27,11 @@
       <y>-imageH*2</y>
       <next probability="0">9</next>
     </spawn>
+    <spawn id="3" probability="10">
+      <x>screenW+10</x>
+      <y>areaH/2*random/100</y>
+      <next probability="0">24</next>
+    </spawn>
   </spawns>
   <animations>
     <animation id="1">
@@ -53,17 +58,23 @@
         <frame>74</frame>
         <frame>75</frame>
         <next probability="10" only="none">1</next>
-        <next probability="10" only="none">2</next>
+        <next probability="10" only="none">3</next>
         <next probability="10" only="none">5</next>
         <action>none</action>
       </sequence>
       <border>
         <next probability="10" only="vertical+">21</next>
         <next probability="10" only="petSide">12</next>
+        <next probability="10" only="window">33</next>
       </border>
       <gravity>
         <next probability="10" only="none">11</next>
       </gravity>
+      <interact>
+        <next probability="10" only="none" trigger="29" direction="infront">29</next>
+        <next probability="10" only="none" trigger="20" direction="any">20</next>
+        <next probability="10" only="none" trigger="35" direction="infront">33</next>
+      </interact>
     </animation>
     <animation id="2">
       <name>idle</name>
@@ -88,15 +99,20 @@
         <frame>55</frame>
         <frame>56</frame>
         <frame>57</frame>
-        <next probability="10" only="none">1</next>
+        <next probability="10" only="none">30</next>
         <next probability="10" only="none">3</next>
         <next probability="10" only="none">4</next>
         <next probability="10" only="window">27</next>
+        <next probability="10" only="none">29</next>
+        <next probability="10" only="none">31</next>
         <action>none</action>
       </sequence>
       <gravity>
         <next probability="10" only="none">8</next>
       </gravity>
+      <interact>
+        <next probability="10" only="none" trigger="31" direction="infront">31</next>
+      </interact>
     </animation>
     <animation id="3">
       <name>blink</name>
@@ -127,7 +143,7 @@
       </gravity>
     </animation>
     <animation id="4">
-      <name>jumpStart</name>
+      <name>jumpIn</name>
       <start>
         <x>0</x>
         <y>0</y>
@@ -151,7 +167,7 @@
       </sequence>
     </animation>
     <animation id="5">
-      <name>longJumpStart</name>
+      <name>longJumpIn</name>
       <start>
         <x>-6</x>
         <y>0</y>
@@ -279,7 +295,6 @@
       </sequence>
       <border>
         <next probability="10" only="none">12</next>
-        <next probability="5" only="none">13</next>
       </border>
     </animation>
     <animation id="9">
@@ -373,7 +388,7 @@
       </border>
     </animation>
     <animation id="12">
-      <name>fall soft</name>
+      <name>land</name>
       <start>
         <x>0</x>
         <y>0</y>
@@ -398,7 +413,7 @@
       </sequence>
     </animation>
     <animation id="13">
-      <name>landB</name>
+      <name>fall soft</name>
       <start>
         <x>0</x>
         <y>0</y>
@@ -706,6 +721,9 @@
         <next probability="10" only="none">23</next>
         <action>none</action>
       </sequence>
+      <border>
+        <next probability="10" only="horizontal+">12</next>
+      </border>
     </animation>
     <animation id="23">
       <name>glide1</name>
@@ -826,7 +844,7 @@
       </sequence>
     </animation>
     <animation id="27">
-      <name>windowHopStart</name>
+      <name>windowHopIn</name>
       <start>
         <x>0</x>
         <y>0</y>
@@ -877,6 +895,263 @@
       </sequence>
       <border>
         <next probability="10" only="taskbar">12</next>
+      </border>
+    </animation>
+    <animation id="29">
+      <name>yoyo</name>
+      <start>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="3" repeat="random/10+4">
+        <frame>81</frame>
+        <frame>77</frame>
+        <frame>78</frame>
+        <frame>79</frame>
+        <frame>80</frame>
+        <frame>76</frame>
+        <frame>76</frame>
+        <frame>77</frame>
+        <frame>78</frame>
+        <next probability="10" only="none">3</next>
+        <action>none</action>
+      </sequence>
+      <gravity>
+        <next probability="10" only="none">8</next>
+      </gravity>
+    </animation>
+    <animation id="30">
+      <name>walkIn</name>
+      <start>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>-6</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="0">
+        <frame>22</frame>
+        <frame>73</frame>
+        <frame>74</frame>
+        <frame>75</frame>
+        <next probability="10" only="none">1</next>
+        <action>none</action>
+      </sequence>
+    </animation>
+    <animation id="31">
+      <name>spin</name>
+      <start>
+        <x>12*(random/50-1)</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="1" repeat="1">
+        <frame>81</frame>
+        <frame>82</frame>
+        <frame>83</frame>
+        <frame>84</frame>
+        <frame>85</frame>
+        <frame>86</frame>
+        <frame>87</frame>
+        <next probability="50" only="none">31</next>
+        <next probability="7" only="none">32</next>
+        <action>none</action>
+      </sequence>
+      <border>
+        <next probability="10" only="vertical">3</next>
+      </border>
+      <gravity>
+        <next probability="10" only="none">8</next>
+      </gravity>
+      <interact>
+        <next probability="10" only="none" trigger="2" direction="any">32</next>
+      </interact>
+    </animation>
+    <animation id="32">
+      <name>lunge</name>
+      <start>
+        <x>-12</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="0">
+        <frame>82</frame>
+        <frame>88</frame>
+        <frame>88</frame>
+        <frame>89</frame>
+        <frame>90</frame>
+        <frame>91</frame>
+        <frame>91</frame>
+        <frame>91</frame>
+        <frame>92</frame>
+        <next probability="10" only="none">3</next>
+        <next probability="10" only="none">30</next>
+        <action>none</action>
+      </sequence>
+      <border>
+        <next probability="10" only="vertical">21</next>
+      </border>
+    </animation>
+    <animation id="33">
+      <name>diveIn</name>
+      <start>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="0">
+        <frame>110</frame>
+        <frame>110</frame>
+        <next probability="10" only="none">34</next>
+        <action>none</action>
+      </sequence>
+    </animation>
+    <animation id="34">
+      <name>dive</name>
+      <start>
+        <x>-5</x>
+        <y>-5</y>
+        <offsety>3</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </start>
+      <end>
+        <x>-1</x>
+        <y>15</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </end>
+      <sequence repeatfrom="4" repeat="5">
+        <frame>109</frame>
+        <frame>109</frame>
+        <frame>108</frame>
+        <frame>108</frame>
+        <frame>107</frame>
+        <frame>107</frame>
+        <next probability="10" only="none">36</next>
+        <action>none</action>
+      </sequence>
+      <border>
+        <next probability="10" only="taskbar">35</next>
+      </border>
+    </animation>
+    <animation id="35">
+      <name>breakdance</name>
+      <start>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="0">
+        <frame>106</frame>
+        <frame>106</frame>
+        <frame>105</frame>
+        <frame>104</frame>
+        <frame>101</frame>
+        <frame>100</frame>
+        <frame>99</frame>
+        <frame>98</frame>
+        <frame>97</frame>
+        <frame>96</frame>
+        <frame>95</frame>
+        <frame>94</frame>
+        <frame>93</frame>
+        <frame>104</frame>
+        <frame>103</frame>
+        <frame>102</frame>
+        <frame>102</frame>
+        <frame>101</frame>
+        <frame>99</frame>
+        <frame>98</frame>
+        <frame>106</frame>
+        <frame>106</frame>
+        <frame>107</frame>
+        <frame>108</frame>
+        <frame>109</frame>
+        <frame>58</frame>
+        <frame>110</frame>
+        <frame>41</frame>
+        <next probability="10" only="none">2</next>
+        <action>none</action>
+      </sequence>
+    </animation>
+    <animation id="36">
+      <name>diveFall</name>
+      <start>
+        <x>-1</x>
+        <y>15</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>20</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="100">
+        <frame>107</frame>
+        <next probability="10" only="none">14</next>
+        <action>none</action>
+      </sequence>
+      <border>
+        <next probability="10" only="horizontal+">35</next>
       </border>
     </animation>
   </animations>
