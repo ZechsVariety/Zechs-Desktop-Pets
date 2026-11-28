@@ -29,4 +29,5 @@ v0.2 (WIP)
 * Animations:
 
   * Underwear glide
+  * Hop off windows
 

@@ -2,8 +2,8 @@
 <animations xmlns:xsd="https://esheep.petrucci.ch/ https://raw.githubusercontent.com/Adrianotiger/desktopPet/master/Resources/animations.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://esheep.petrucci.ch/">
   <header>
     <author>Zecheriah</author>
-    <title>Spongebob</title>
-    <petname>Spongebob</petname>
+    <title>SpongeBob</title>
+    <petname>SpongeBob</petname>
     <version>0.2</version>
     <info>Ohhhh who lives in a pineapple under the sea spongebob squarepants absorbant and yellow and poreous as he spongebob squarepants if nautical nonsense be something you wish spongebob squarepants and drop and the deck and flop like a fish spongebob squarepants spongebob squarepants ow my hand</info>
     <application>1</application>
@@ -91,6 +91,7 @@
         <next probability="10" only="none">1</next>
         <next probability="10" only="none">3</next>
         <next probability="10" only="none">4</next>
+        <next probability="10" only="window">27</next>
         <action>none</action>
       </sequence>
       <gravity>
@@ -823,6 +824,60 @@
         <next probability="10" only="none">1</next>
         <action>none</action>
       </sequence>
+    </animation>
+    <animation id="27">
+      <name>windowHopStart</name>
+      <start>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>80</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="0">
+        <frame>58</frame>
+        <frame>58</frame>
+        <frame>61</frame>
+        <next probability="10" only="none">28</next>
+        <action>none</action>
+      </sequence>
+    </animation>
+    <animation id="28">
+      <name>windowHop</name>
+      <start>
+        <x>-2</x>
+        <y>-5</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>15</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </end>
+      <sequence repeatfrom="2" repeat="4">
+        <frame>61</frame>
+        <frame>61</frame>
+        <frame>62</frame>
+        <frame>62</frame>
+        <frame>63</frame>
+        <frame>63</frame>
+        <next probability="10" only="none">22</next>
+        <action>none</action>
+      </sequence>
+      <border>
+        <next probability="10" only="taskbar">12</next>
+      </border>
     </animation>
   </animations>
   <childs />
