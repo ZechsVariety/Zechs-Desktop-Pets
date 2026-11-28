@@ -28,10 +28,12 @@ v0.2 (WIP)
 
 * Animations:
 
-  * Underwear glide (+ new spawn)
+  * Underwear glide
   * Emotes (pirouette dance, yoyo)
   * Dive and breakdance
+  * Hang from the ceiling
   * Hop off windows
   * Walk in/out transitions
+* Spawns: underwear glide and ceiling hang
 * Basic interactions (mimic some animations)
 
