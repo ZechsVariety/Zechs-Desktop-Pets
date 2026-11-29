@@ -32,8 +32,8 @@ v0.2 (WIP)
   * Emotes (pirouette dance, yoyo)
   * Dive and breakdance
   * Hang from the ceiling
+  * 2 new spawns (+1 rare one)
   * Hop off windows
   * Walk in/out transitions
-* Spawns: underwear glide and ceiling hang
 * Basic interactions (mimic some animations)
 

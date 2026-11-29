@@ -37,6 +37,11 @@
       <y>0</y>
       <next probability="0">38</next>
     </spawn>
+    <spawn id="5" probability="1">
+      <x>screenW*random/100</x>
+      <y>-imageH*2</y>
+      <next probability="0">36</next>
+    </spawn>
   </spawns>
   <animations>
     <animation id="1">
@@ -274,7 +279,7 @@
       </border>
     </animation>
     <animation id="8">
-      <name>fall</name>
+      <name>fallMain</name>
       <start>
         <x>0</x>
         <y>0</y>
@@ -1068,7 +1073,7 @@
         <interval>40</interval>
       </start>
       <end>
-        <x>-1</x>
+        <x>0</x>
         <y>15</y>
         <offsety>0</offsety>
         <opacity>1</opacity>
@@ -1140,7 +1145,7 @@
     <animation id="36">
       <name>diveFall</name>
       <start>
-        <x>-1</x>
+        <x>0</x>
         <y>15</y>
         <offsety>0</offsety>
         <opacity>1</opacity>
@@ -1255,6 +1260,32 @@
       </sequence>
       <border>
         <next probability="10" only="vertical">8</next>
+      </border>
+    </animation>
+    <animation id="40">
+      <name>fall</name>
+      <start>
+        <x>0</x>
+        <y>-2</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </start>
+      <end>
+        <x>0</x>
+        <y>0</y>
+        <offsety>0</offsety>
+        <opacity>1</opacity>
+        <interval>40</interval>
+      </end>
+      <sequence repeatfrom="0" repeat="0">
+        <frame>61</frame>
+        <frame>61</frame>
+        <next probability="10" only="none">8</next>
+        <action>none</action>
+      </sequence>
+      <border>
+        <next probability="10" only="horizontal">37</next>
       </border>
     </animation>
   </animations>
