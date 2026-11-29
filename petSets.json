@@ -83,7 +83,7 @@
         {
           "folder" : "spongebob",
           "author" : "Zecheriah",
-          "lastupdate" : "2026-11-28"
+          "lastupdate" : "2026-11-29"
         }
       ],
       "vanillaPets": [
@@ -250,14 +250,14 @@
       "description": "Here's a collection of my favourite Desktop Pets! (NOTE: I am 100% biased lol) WARNING: Foxy is extremely loud!",
       "zechsPets": [
         {
+          "folder" : "spongebob",
+          "author" : "Zecheriah",
+          "lastupdate" : "2026-11-29"
+        },
+        {
           "folder": "pingus_expansion",
           "author": "Zecheriah",
           "lastupdate": "2026-11-25"
-        },
-        {
-          "folder" : "spongebob",
-          "author" : "Zecheriah",
-          "lastupdate" : "2026-11-28"
         },
         {
           "folder": "twin_shot",
@@ -391,7 +391,7 @@
         {
           "folder" : "spongebob",
           "author" : "Zecheriah",
-          "lastupdate" : "2026-11-28"
+          "lastupdate" : "2026-11-29"
         }
       ]
     },

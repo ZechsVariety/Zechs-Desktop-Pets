@@ -38,3 +38,10 @@ v0.2 (2026-11-28)
   * Walk in/out transitions
 * Basic interactions (mimic some animations)
 
+
+
+v1.0 (WIP)
+
+* Bubbles!
+* Patrick can now react to SpongeBob from both sides
+
