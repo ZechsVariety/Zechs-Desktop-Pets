@@ -24,15 +24,16 @@ v0.1 (2026-11-27)
 
 
 
-v0.2 (WIP)
+v0.2 (2026-11-28)
 
+* Patrick cameo :O
 * Animations:
 
   * Underwear glide
   * Emotes (pirouette dance, yoyo)
   * Dive and breakdance
   * Hang from the ceiling
-  * 2 new spawns (+1 rare one)
+  * 2 new spawns (+1 rare one) reusing animations
   * Hop off windows
   * Walk in/out transitions
 * Basic interactions (mimic some animations)
