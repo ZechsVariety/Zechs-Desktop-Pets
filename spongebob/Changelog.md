@@ -40,8 +40,8 @@ v0.2 (2026-11-28)
 
 
 
-v1.0 (WIP)
+v1.0 (2026-11-29)
 
-* Bubbles!
+* Bubbles! With 3 different variations
 * Patrick can now react to SpongeBob from both sides
 

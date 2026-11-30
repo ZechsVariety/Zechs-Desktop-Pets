@@ -1,6 +1,6 @@
 # SpongeBob v1.0
 
-The teeny tiny cutie patootie Bob is here and ready to blow some bubbles!
+The teeny tiny cutie patootie sponge is here and ready to blow some bubbles!
 
 
 
@@ -13,7 +13,7 @@ The teeny tiny cutie patootie Bob is here and ready to blow some bubbles!
 * Cling to the ceiling
 * Show off his yoyo
 * Dive off window corners and breakdance
-* Secret cameo...
+* A rare cameo...
 
 
 
