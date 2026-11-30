@@ -2056,14 +2056,12 @@
       </sequence>
       <border>
         <next probability="10" only="vertical">62</next>
-        <next probability="10" only="petSide">64</next>
         <next probability="10" only="horizontal">62</next>
       </border>
       <interact>
         <next probability="10" only="none" trigger="18" direction="any">61</next>
         <next probability="10" only="none" trigger="19" direction="any">61</next>
         <next probability="10" only="none" trigger="20" direction="any">61</next>
-        <next probability="10" only="none" trigger="61" direction="any">61</next>
         <next probability="10" only="none" trigger="37" direction="any">61</next>
         <next probability="10" only="none" trigger="38" direction="any">61</next>
         <next probability="10" only="none" trigger="39" direction="any">61</next>
@@ -2084,6 +2082,49 @@
         <next probability="10" only="none" trigger="61" direction="any">61</next>
         <next probability="10" only="none" trigger="62" direction="any">61</next>
         <next probability="10" only="none" trigger="64" direction="any">61</next>
+        <next probability="10" only="none" trigger="65" direction="any">61</next>
+        <next probability="10" only="none" trigger="1" direction="any">64</next>
+        <next probability="10" only="none" trigger="2" direction="any">64</next>
+        <next probability="10" only="none" trigger="3" direction="any">64</next>
+        <next probability="10" only="none" trigger="4" direction="any">64</next>
+        <next probability="10" only="none" trigger="5" direction="any">64</next>
+        <next probability="10" only="none" trigger="6" direction="any">64</next>
+        <next probability="10" only="none" trigger="7" direction="any">64</next>
+        <next probability="10" only="none" trigger="8" direction="any">64</next>
+        <next probability="10" only="none" trigger="9" direction="any">64</next>
+        <next probability="10" only="none" trigger="10" direction="any">64</next>
+        <next probability="10" only="none" trigger="11" direction="any">64</next>
+        <next probability="10" only="none" trigger="12" direction="any">64</next>
+        <next probability="10" only="none" trigger="13" direction="any">64</next>
+        <next probability="10" only="none" trigger="14" direction="any">64</next>
+        <next probability="10" only="none" trigger="15" direction="any">64</next>
+        <next probability="10" only="none" trigger="16" direction="any">64</next>
+        <next probability="10" only="none" trigger="17" direction="any">64</next>
+        <next probability="10" only="none" trigger="21" direction="any">64</next>
+        <next probability="10" only="none" trigger="22" direction="any">64</next>
+        <next probability="10" only="none" trigger="23" direction="any">64</next>
+        <next probability="10" only="none" trigger="24" direction="any">64</next>
+        <next probability="10" only="none" trigger="25" direction="any">64</next>
+        <next probability="10" only="none" trigger="26" direction="any">64</next>
+        <next probability="10" only="none" trigger="27" direction="any">64</next>
+        <next probability="10" only="none" trigger="28" direction="any">64</next>
+        <next probability="10" only="none" trigger="29" direction="any">64</next>
+        <next probability="10" only="none" trigger="30" direction="any">64</next>
+        <next probability="10" only="none" trigger="31" direction="any">64</next>
+        <next probability="10" only="none" trigger="32" direction="any">64</next>
+        <next probability="10" only="none" trigger="33" direction="any">64</next>
+        <next probability="10" only="none" trigger="34" direction="any">64</next>
+        <next probability="10" only="none" trigger="35" direction="any">64</next>
+        <next probability="10" only="none" trigger="36" direction="any">64</next>
+        <next probability="10" only="none" trigger="40" direction="any">64</next>
+        <next probability="10" only="none" trigger="41" direction="any">64</next>
+        <next probability="10" only="none" trigger="51" direction="any">64</next>
+        <next probability="10" only="none" trigger="52" direction="any">64</next>
+        <next probability="10" only="none" trigger="56" direction="any">64</next>
+        <next probability="10" only="none" trigger="57" direction="any">64</next>
+        <next probability="10" only="none" trigger="58" direction="any">64</next>
+        <next probability="10" only="none" trigger="63" direction="any">64</next>
+        <next probability="10" only="none" trigger="66" direction="any">64</next>
       </interact>
     </animation>
     <animation id="62">
