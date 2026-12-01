@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlist xmlns="http://xspf.org/ns/0/" xmlns:vlc="http://www.videolan.org/vlc/playlist/ns/0/" version="1">
+	<title>Playlist</title>
+	<trackList>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/CINE_1_PAT_LINE1_converted.mp3</location>
+			<duration>9717</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>0</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/CINE_PB_SL09_PAT_LINE1_converted.mp3</location>
+			<duration>5955</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>1</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_DAMAGE_LINE_1_converted.mp3</location>
+			<duration>3134</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>2</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_DAMAGE_LINE_2_converted.mp3</location>
+			<duration>2612</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>3</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_DAMAGE_LINE_3_converted.mp3</location>
+			<duration>4728</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>4</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_DAMAGE_LINE_4_converted.mp3</location>
+			<duration>1384</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>5</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_DAMAGE_LINE_8_converted.mp3</location>
+			<duration>2246</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>6</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_IDLE_LINE_14_converted.mp3</location>
+			<duration>5328</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>7</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_IDLE_LINE_1_converted.mp3</location>
+			<duration>3004</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>8</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_IDLE_LINE_4_converted.mp3</location>
+			<duration>7601</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>9</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GB_PAT_IDLE_LINE_5_converted.mp3</location>
+			<duration>2115</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>10</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/GP_HammerPU_Pat_Line2_converted.mp3</location>
+			<duration>2272</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>11</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/HUB_DD1_PAT_LINE4_converted.mp3</location>
+			<duration>4937</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>12</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/LVL7_PAT_IDLE_LINE_3_converted.mp3</location>
+			<duration>4884</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>13</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/SHUB_Pat_%20emote_woohoo_01_converted.mp3</location>
+			<duration>1410</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>14</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/patrick%20voicelines/SHUB_Pat_%20emote_woohoo_02_converted.mp3</location>
+			<duration>1123</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>15</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/BOOT_collectible_key_reveal_converted.mp3</location>
+			<duration>2324</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>16</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/BOOT_karate_kick_converted.mp3</location>
+			<duration>885</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>17</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_01_converted.mp3</location>
+			<duration>235</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>18</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_02_converted.mp3</location>
+			<duration>287</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>19</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_03_converted.mp3</location>
+			<duration>261</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>20</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_04_converted.mp3</location>
+			<duration>287</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>21</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_05_converted.mp3</location>
+			<duration>566</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>22</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_06_converted.mp3</location>
+			<duration>566</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>23</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_07_converted.mp3</location>
+			<duration>261</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>24</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_08_converted.mp3</location>
+			<duration>622</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>25</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/bub_09_converted.mp3</location>
+			<duration>287</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>26</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/ENV_electric_arc_converted.mp3</location>
+			<duration>3969</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>27</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/ENV_spinwheel_light_converted.mp3</location>
+			<duration>712</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>28</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/jose_spinup_2_converted.mp3</location>
+			<duration>1147</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>29</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/Keith_saw%20%282%29_converted.mp3</location>
+			<duration>1094</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>30</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/NME_basic_spin_attack_spinning%20%282%29_converted.mp3</location>
+			<duration>288</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>31</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/NME_basic_stun_converted.mp3</location>
+			<duration>574</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>32</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/NME_basic_stun_stars_converted.mp3</location>
+			<duration>992</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>33</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/PAT_jump_double_converted.mp3</location>
+			<duration>360</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>34</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/pat_stun_01_converted.mp3</location>
+			<duration>648</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>35</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/pat_zap_01%20%282%29_converted.mp3</location>
+			<duration>391</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>36</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/pat_zap_01_converted.mp3</location>
+			<duration>600</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>37</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/pat_zap_03%20%282%29_converted.mp3</location>
+			<duration>548</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>38</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/pat_zap_03_converted.mp3</location>
+			<duration>940</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>39</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_death_frag_shatter_converted.mp3</location>
+			<duration>653</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>40</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_death_goo_splash_converted.mp3</location>
+			<duration>2115</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>41</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_hit_impact_03_converted.mp3</location>
+			<duration>432</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>42</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_jump_converted.mp3</location>
+			<duration>468</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>43</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_run_ice_04_converted.mp3</location>
+			<duration>313</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>44</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_slide_whistle_converted.mp3</location>
+			<duration>540</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>45</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SBOB_springboard_bounce_03_converted.mp3</location>
+			<duration>396</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>46</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SL08_wall_destroy_converted.mp3</location>
+			<duration>1368</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>47</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/sfx/SPWN_place_holder_converted.mp3</location>
+			<duration>288</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>48</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/big%20bubble</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>49</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/bubbles</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>50</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/bubbles%20dizzy</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>51</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/cling</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>52</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/damage</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>53</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/dance</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>54</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/fall</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>55</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/kill</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>56</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/mr%20krabs</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>57</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/other</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>58</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/patrick/GB_SB_NME_SUCESS_Line_20_converted.mp3</location>
+			<duration>1175</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>59</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/patrick/GP_OutPU_SB_Line4_converted.mp3</location>
+			<duration>1776</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>60</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/patrick/HM_SL01_SB_SETUP_1_LINE1_converted.mp3</location>
+			<duration>2925</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>61</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/patrick/HUB_DD1_SB_LINE3_converted.mp3</location>
+			<duration>2873</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>62</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/patrick/HUB_DD9_SB_LINE1_converted.mp3</location>
+			<duration>7105</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>63</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/plankton</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>64</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/sandy/HUB_DD2_SB_LINE2_converted.mp3</location>
+			<duration>1697</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>65</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/spawn</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>66</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/squidward</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>67</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/toss</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>68</vlc:id>
+			</extension>
+		</track>
+		<track>
+			<location>file:///C:/Users/Zech/Games/eSheep/Zechs-Desktop-Pets/source/spongebob/sounds/mp3/spongebob%20voicelines/yoyo</location>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>69</vlc:id>
+			</extension>
+		</track>
+	</trackList>
+	<extension application="http://www.videolan.org/vlc/playlist/0">
+		<vlc:item tid="0"/>
+		<vlc:item tid="1"/>
+		<vlc:item tid="2"/>
+		<vlc:item tid="3"/>
+		<vlc:item tid="4"/>
+		<vlc:item tid="5"/>
+		<vlc:item tid="6"/>
+		<vlc:item tid="7"/>
+		<vlc:item tid="8"/>
+		<vlc:item tid="9"/>
+		<vlc:item tid="10"/>
+		<vlc:item tid="11"/>
+		<vlc:item tid="12"/>
+		<vlc:item tid="13"/>
+		<vlc:item tid="14"/>
+		<vlc:item tid="15"/>
+		<vlc:item tid="16"/>
+		<vlc:item tid="17"/>
+		<vlc:item tid="18"/>
+		<vlc:item tid="19"/>
+		<vlc:item tid="20"/>
+		<vlc:item tid="21"/>
+		<vlc:item tid="22"/>
+		<vlc:item tid="23"/>
+		<vlc:item tid="24"/>
+		<vlc:item tid="25"/>
+		<vlc:item tid="26"/>
+		<vlc:item tid="27"/>
+		<vlc:item tid="28"/>
+		<vlc:item tid="29"/>
+		<vlc:item tid="30"/>
+		<vlc:item tid="31"/>
+		<vlc:item tid="32"/>
+		<vlc:item tid="33"/>
+		<vlc:item tid="34"/>
+		<vlc:item tid="35"/>
+		<vlc:item tid="36"/>
+		<vlc:item tid="37"/>
+		<vlc:item tid="38"/>
+		<vlc:item tid="39"/>
+		<vlc:item tid="40"/>
+		<vlc:item tid="41"/>
+		<vlc:item tid="42"/>
+		<vlc:item tid="43"/>
+		<vlc:item tid="44"/>
+		<vlc:item tid="45"/>
+		<vlc:item tid="46"/>
+		<vlc:item tid="47"/>
+		<vlc:item tid="48"/>
+		<vlc:item tid="49"/>
+		<vlc:item tid="50"/>
+		<vlc:item tid="51"/>
+		<vlc:item tid="52"/>
+		<vlc:item tid="53"/>
+		<vlc:item tid="54"/>
+		<vlc:item tid="55"/>
+		<vlc:item tid="56"/>
+		<vlc:item tid="57"/>
+		<vlc:item tid="58"/>
+		<vlc:item tid="59"/>
+		<vlc:item tid="60"/>
+		<vlc:item tid="61"/>
+		<vlc:item tid="62"/>
+		<vlc:item tid="63"/>
+		<vlc:item tid="64"/>
+		<vlc:item tid="65"/>
+		<vlc:item tid="66"/>
+		<vlc:item tid="67"/>
+		<vlc:item tid="68"/>
+		<vlc:item tid="69"/>
+	</extension>
+</playlist>
