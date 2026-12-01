@@ -61,4 +61,5 @@ v1.2 (WIP)
   * Hurt
   * Drag
   * Kill
+  * Glide
 
