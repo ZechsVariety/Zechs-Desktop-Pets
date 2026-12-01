@@ -60,4 +60,5 @@ v1.2 (WIP)
   * Fast fall
   * Hurt
   * Drag
+  * Kill
 
