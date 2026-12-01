@@ -47,7 +47,17 @@ v1.0 (2026-11-29)
 
 
 
-v1.1 (WIP)
+v1.1 (2026-11-30)
 
 * Plenty of sound effects!
+
+
+
+v1.2 (WIP)
+
+* Fully voiced with over \[] voicelines!! There are several voicelines for:
+
+  * Fast fall
+  * Hurt
+  * Drag
 

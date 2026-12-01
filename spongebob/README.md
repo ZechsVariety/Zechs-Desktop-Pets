@@ -1,4 +1,8 @@
-# SpongeBob v1.1
+NOTE: SpongeBob is fully voice-acted, so turn up the sound!!
+
+
+
+# SpongeBob v1.2
 
 The teeny tiny cutie patootie sponge is here and ready to blow some bubbles!
 
@@ -6,7 +10,8 @@ The teeny tiny cutie patootie sponge is here and ready to blow some bubbles!
 
 ## Features
 
-* Lotsa sound effects!
+* Over \[] voicelines!
+* Lotsa sound effects
 * Run and jump around
 * Blow lotsa bubbles
 * Dance like a ballerina
