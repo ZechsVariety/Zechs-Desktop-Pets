@@ -241,6 +241,16 @@
           "folder" : "sheep_mate",
           "author" : "TheSuperCat",
           "lastupdate" : "2026-11-16"
+        },
+        {
+          "folder" : "snow",
+          "author" : "Adriano",
+          "lastupdate" : "2026-12-07"
+        },
+        {
+          "folder" : "esheep64_snow",
+          "author" : "Adriano",
+          "lastupdate" : "2026-12-07"
         }
       ]
     },
@@ -431,6 +441,16 @@
           "folder": "negima",
           "author": "Adriano",
           "lastupdate": "2019-10-16"
+        },
+        {
+          "folder" : "snow",
+          "author" : "Adriano",
+          "lastupdate" : "2026-12-07"
+        },
+        {
+          "folder" : "esheep64_snow",
+          "author" : "Adriano",
+          "lastupdate" : "2026-12-07"
         }
       ]
     },
@@ -579,6 +599,11 @@
           "folder" : "sheep_mate",
           "author" : "TheSuperCat",
           "lastupdate" : "2026-11-16"
+        },
+        {
+          "folder" : "esheep64_snow",
+          "author" : "Adriano",
+          "lastupdate" : "2026-12-07"
         }
       ]
     },
