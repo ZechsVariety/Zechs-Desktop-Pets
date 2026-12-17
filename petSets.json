@@ -319,6 +319,65 @@
       ]
     },
     {
+      "title": "Pets for Drawing",
+      "folder": "sets/zechs_favs",
+      "description": "My favourite pets, but specifically the ones that won't bother you TOO much while drawing",
+      "zechsPets": [
+        {
+          "folder" : "spongebob",
+          "author" : "Zecheriah",
+          "lastupdate" : "2026-12-01"
+        },
+        {
+          "folder": "pingus_expansion",
+          "author": "Zecheriah",
+          "lastupdate": "2026-11-25"
+        },
+        {
+          "folder": "twin_shot",
+          "author": "Zecheriah",
+          "lastupdate": "2026-11-23"
+        },
+        {
+          "folder": "jerma_compact",
+          "author": "Zecheriah",
+          "lastupdate": "2026-11-23"
+        },
+        {
+          "folder": "skywire_bean",
+          "author": "Zecheriah",
+          "lastupdate": "2026-09-15"
+        },
+        {
+          "folder": "mortimer",
+          "author": "Zecheriah",
+          "lastupdate": "2026-05-27"
+        },
+        {
+          "folder": "lemming",
+          "author": "Zecheriah",
+          "lastupdate": "2026-07-17"
+        },
+        {
+          "folder" : "foxy_jumpscare",
+          "author" : "Zecheriah",
+          "lastupdate" : "2026-10-25"
+        }
+      ],
+      "vanillaPets": [
+        {
+          "folder": "green_sheep",
+          "author": "Oliver B.",
+          "lastupdate": "2021-05-02"
+        },
+        {
+          "folder" : "sheep_mate",
+          "author" : "TheSuperCat",
+          "lastupdate" : "2026-11-16"
+        }
+      ]
+    },
+    {
       "title": "Zech's Pets",
       "folder": "sets/zechs_pets",
       "description": "All my pets! Some are more finished than others.",
